@@ -1,0 +1,5 @@
+com\bajaj\health\qualifier1\service\QualifierService.class
+com\bajaj\health\qualifier1\dto\SolutionRequest.class
+com\bajaj\health\qualifier1\dto\WebhookRequest.class
+com\bajaj\health\qualifier1\Qualifier1Application.class
+com\bajaj\health\qualifier1\dto\WebhookResponse.class
